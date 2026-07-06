@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+screenshots/
+logs/
+incoming/*
+processed/*
+!incoming/.gitkeep
+!processed/.gitkeep
